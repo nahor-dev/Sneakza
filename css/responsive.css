@@ -1,0 +1,268 @@
+@media (max-width: 1096px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+  .recommended {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    text-align: left;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #e7e7e7;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    padding: 0;
+    color: black;
+    font-size: 1.2rem;
+    font-family: Georgia, Times, "Times New Roman", serif;
+  }
+
+  .nav ul.nav-open {
+    display: flex;
+  }
+
+  .nav ul li {
+    width: 100%;
+  }
+
+  .nav ul a {
+    display: block;
+    width: 100%;
+    padding: 12px 20px;
+    margin: 0;
+    box-sizing: border-box;
+    color: black;
+    text-align: left;
+  }
+
+  .nav ul a:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    text-decoration: none;
+  }
+
+  .menu_btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+}
+
+
+
+@media (max-width: 470px) {
+  
+  .container{
+    width: 100%;
+  }
+}
+
+ 
+
+
+
+
+
+@media (min-width: 512px) {
+  .recommended {
+    display: flex;
+    flex-wrap: wrap; /* allows wrapping to the next line */
+    gap: 20px; /* space between cards */
+    justify-content: center; /* center the cards horizontally */
+  }
+
+  .rec-card {
+    position: relative;
+    width: calc(50% - 10px); /* two per row with gap */
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+  .rec-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .rec-card .overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 10px;
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+    text-align: center;
+    font-weight: bold;
+  }
+}
+
+@media (min-width: 1096px) {
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  /* Make nav-icons act like a full row */
+  .nav-icons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    gap: 20px;
+  }
+  
+
+  /* LOGO (left) */
+  .logo {
+    flex: 0 0 auto;
+  }
+
+  /* MENU (center) */
+  .nav-icons ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+  }
+
+  .inter .login{
+    padding: 10px 15px;
+  }
+  .inter .signup{
+    padding: 10px 15px;
+  }
+
+  .nav-icons ul li {
+    list-style: none;
+  }
+
+  .nav-icons ul a {
+    text-decoration: none;
+    color: inherit;
+  }
+  .nav-icons ul a li:hover{
+    color: black;
+  }
+
+  /* RIGHT SIDE (icons + login/signup) */
+  .nav-icons .icons {
+    display: flex;
+    gap: 15px;
+    flex: 0 0 auto;
+  }
+
+  .nav-icons .inter {
+    display: flex;
+    gap: 10px;
+    flex: 0 0 auto;
+  }
+
+  /* Hide burger */
+  .menu_btn {
+    display: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Align the header order on large screens */
+.nav-icons ul {
+  order: 2;
+}
+.nav-icons .icons {
+  order: 3;
+}
+.nav-icons .inter {
+  order: 4;
+}
+
+/* Optional: make links spacing uniform */
+.nav-icons ul li {
+  list-style: none;
+  cursor: pointer;
+}
+
+/*  
+
+  /* might be commented  */
+/* .inter .login {
+  color: #fff;
+  border: 1px solid;
+  border-radius: 50px;
+  background-color: #111;
+  opacity: 1;
+
+  text-align: center;
+}
+
+.inter .login:hover {
+  background-color: #111;
+  opacity: 0.7;
+}
+.inter .signup:hover {
+  background-color: #fff;
+  opacity: 0.7;
+}
+
+.inter .signup {
+  background-color: #fff;
+  opacity: 1;
+
+  color: #111;
+  border-radius: 50px;
+  border: 0.5px solid gray;
+  text-align: center;
+}
+
+.inter {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem;
+}  */
